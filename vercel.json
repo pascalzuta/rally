@@ -5,6 +5,17 @@
   "installCommand": "npm ci",
   "framework": "vite",
   "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
+    {
+      "source": "/salted",
+      "destination": "https://salted-creator.vercel.app/salted"
+    },
+    {
+      "source": "/salted/:path*",
+      "destination": "https://salted-creator.vercel.app/salted/:path*"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
   ]
 }
